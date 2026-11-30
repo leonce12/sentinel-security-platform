@@ -6,7 +6,7 @@ Sentinel is a defensive cybersecurity monitoring and threat detection platform f
 
 It is a working, self-contained SIEM-style application: a FastAPI backend, a PostgreSQL database and a React dashboard. It ingests security logs, normalizes them, runs ten transparent detection rules, scores every alert with a documented formula, groups related alerts into incidents and produces PDF reports. All of its core functions work offline with no API keys.
 
-**Live demo:** https://sentinel-security-platform.onrender.com (choose "Explore the live demo" for a read-only account; the free server can take up to a minute to wake after a quiet period)
+**Live demo:** https://sentinel-security-platform-3m1n.onrender.com (choose "Explore the live demo" for a read-only account; the free server can take up to a minute to wake after a quiet period)
 
 [![CI](https://github.com/leonce12/sentinel-security-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/leonce12/sentinel-security-platform/actions/workflows/ci.yml)
 
