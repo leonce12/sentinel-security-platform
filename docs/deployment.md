@@ -14,7 +14,7 @@ Sentinel can be deployed three ways:
 
 ```mermaid
 flowchart LR
-    V[Visitor's browser] -- HTTPS --> R[Render free web service<br/>sentinel-security-platform.onrender.com<br/>FastAPI serves the API and the built React app]
+    V[Visitor's browser] -- HTTPS --> R[Render free web service<br/>sentinel-security-platform-3m1n.onrender.com<br/>FastAPI serves the API and the built React app]
     R -- TLS, sslmode=require --> N[(Neon free PostgreSQL<br/>Frankfurt)]
 ```
 
@@ -54,7 +54,7 @@ Nothing to do on Neon's free plan. If you ever switch to a new empty database, u
 ### Verifying a deployment
 
 ```bash
-python e2e/smoke_public.py --base-url https://sentinel-security-platform.onrender.com --report docs/live-smoke-results.md
+python e2e/smoke_public.py --base-url https://sentinel-security-platform-3m1n.onrender.com --report docs/live-smoke-results.md
 ```
 
 The script checks the landing page, health and database, security headers, the read-only demo, every viewer page, that administrative pages are refused, the mobile layout and console errors.
