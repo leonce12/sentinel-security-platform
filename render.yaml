@@ -23,7 +23,7 @@ services:
       - key: SENTINEL_COOKIE_SECURE
         value: "true"
       - key: SENTINEL_CORS_ORIGINS
-        value: https://sentinel-security-platform.onrender.com
+        value: https://sentinel-security-platform-3m1n.onrender.com
       - key: SENTINEL_PUBLIC_DEMO
         value: "true"                # "Explore the live demo" signs visitors in as a read-only Viewer
       - key: SENTINEL_LOAD_DEMO_ON_EMPTY

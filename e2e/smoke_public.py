@@ -4,7 +4,7 @@ Checks the landing page, the read-only demo, every page a Viewer can open, that 
 pages are refused, console errors (including CSP violations), the mobile layout and, if a
 password is supplied, an administrator sign-in. Writes the observed result of each check.
 
-    python e2e/smoke_public.py --base-url https://sentinel-security-platform.onrender.com \
+    python e2e/smoke_public.py --base-url https://sentinel-security-platform-3m1n.onrender.com \
         --report docs/live-smoke-results.md [--admin <admin-username> --admin-password-env SENTINEL_ADMIN_PASSWORD]
 """
 
